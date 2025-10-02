@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LORD MORALE'S HOTEL</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LORD MORALE'S HOTEL</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <h1>Welcome to LORD MORALE'S HOTEL</h1>
+        <p>Luxury & Comfort in the Heart of the City</p>
+        <a href="#booking" class="btn">Book Now</a>
+    </section>
+    <section id="rooms" class="rooms">
+        <h2>Our Rooms</h2>
+        <div class="room-list">
+            <div class="room">
+                <img src="Deluxe-Room-png.jpg" alt="Deluxe Room">
+                <h3>Deluxe Room</h3>
+                <p>Spacious room with king-size bed, city view, and free Wi-Fi.</p>
+                <span class="price">$120/night</span>
+            </div>
+            <div class="room">
+                <img src="luxury room png.webp" alt="Suite">
+                <h3>Suite</h3>
+                <p>Luxury suite with living area, balcony, and complimentary breakfast.</p>
+                <span class="price">$200/night</span>
+            </div>
+            <div class="room">
+                <img src="standard room png.jpg" alt="Standard Room">
+                <h3>Standard Room</h3>
+                <p>Comfortable room with queen-size bed and modern amenities.</p>
+                <span class="price">$90/night</span>
+            </div>
+        </div>
+    </section>
+    <section id="booking" class="booking">
+        <h2>Book a Room</h2>
+        <form id="bookingForm" action="index.php" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <select name="room" required>
+                <option value="">Select Room</option>
+                <option value="Deluxe Room">Deluxe Room</option>
+                <option value="Suite">Suite</option>
+                <option value="Standard Room">Standard Room</option>
+            </select>
+            <input type="date" name="checkin" required>
+            <input type="date" name="checkout" required>
+            <button type="submit" class="btn">Book Now</button>
+        </form>
+        <div id="bookingMessage"></div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div id="contactMessage"></div>
+        <div class="info">
+            <p><strong>Address:</strong> 123 Main St, City Center UK</p>
+            <p><strong>Phone:</strong> </p>
+            <p><strong>Email:</strong> obianikaAnthony@gmail.com</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 LORD MORALE'S HOTEL. All rights reserved.</p>
+    </footer>
+</body>
+</html>
